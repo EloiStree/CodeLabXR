@@ -90,6 +90,11 @@ The idea is to upload your GDScript to GitHub, allowing players to load your AI 
 But that's another topic!  
 
 
+## Input Exceptions
+
+Some games will have input controls implemented. I'd like kids to be able to play directly in the headset and get inspired to learn robotics.
+Like that one time I put a Quest headset on some kids at a youth hostel, and they drained all the batteries! ;)
+But Input should not be the main focus of the application.   
 
 # Learning
 
