@@ -30,7 +30,7 @@ Play for free by sideloading it from this GitHub repository.
 Developed in Godot, using the Steam Frame.    
 
 - [GitHub Releases](https://github.com/EloiStree/CodeLabXR/releases)
-- [Itch.io](https://eloistree.itch.io/codelabxr)
+- ~~[Itch.io](https://eloistree.itch.io/codelabxr)~~
 - ~~Meta Store~~
 - ~~Steam Frame~~
 
