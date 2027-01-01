@@ -16,6 +16,11 @@ The game is composed of simple robotic mini-simulations, nothing more.
 The goal is to keep things simple so I can focus on code stability and maintenance throughout the year.   
 The main focus is CodeLabTV, followed by having fun in XR with features that have already been tested and validated in 2D.   
 
+**Buyable component:**
+
+Like [CodeLabTV](https://github.com/EloiStree/CodeLabTV), my aim is to create minigames that you could reproduce in real life by buying the components from hardware stores [🎵](https://www.youtube.com/watch?v=Chc9DwDkWn0).    
+
+
 ---
 
 **Download:**
