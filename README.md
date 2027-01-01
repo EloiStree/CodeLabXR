@@ -4,7 +4,7 @@
 
 **Ideal Workflow:**
 
-[Create for TV](https://github.com/EloiStree/CodeLabTV) → [Have Fun in XR](https://github.com/EloiStree/CodeLabXR) → [Compete in Cinema](https://github.com/EloiStree/CodeLabCinema)
+[Learn code on TV](https://github.com/EloiStree/CodeLabTV) → [Have Fun in XR](https://github.com/EloiStree/CodeLabXR) → [Compete in Cinema](https://github.com/EloiStree/CodeLabCinema)
 
 **Philosophy of CodeLab Games:**  
 [ReadMe.md](https://github.com/EloiStree/CodeLabTV)  
