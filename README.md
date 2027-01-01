@@ -1,6 +1,6 @@
 **Project in one line:**
 
-> Now that you've learned how to control robots over UDP with CodeLabTV, let's have some fun!
+> Now that you've learned how to control robots over UDP with CodeLabTV, let's have some fun in XR!
 
 **Ideal Workflow:**
 
