@@ -71,7 +71,7 @@ One of the ideas driving this concept is that robots, from Amazon to AliExpress,
 Professional robotics equipment for engineering jobs can cost anywhere from $1,000 to $20,000.
 
 Meanwhile, with Godot XR, we can simulate 5 to 50 robots in a Quest game for free, without killing the CPU.   
-The goal of CodeLabXR is to give kids the tools to learn robotics for the price of a game, around $20-40 on Store.  
+The goal of CodeLabXR is to give kids the tools to learn robotics for the price of a cheap game, around $20 on Store.  
 
 But, just like CodeLabTV, the rules are simple: no input devices allowed, only code!
 
