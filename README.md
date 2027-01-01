@@ -62,6 +62,11 @@ git submodule foreach 'git switch main'
 
 ### Godotarium
 
+
+[<img width="1307" height="668" alt="{A601B0FB-D977-44A3-88EE-7FFB04A96752}" src="https://github.com/user-attachments/assets/2bc4ae01-3d59-450a-8119-482663966a52" />
+](https://youtu.be/5CaVhGTG8eA?t=463)   
+https://youtu.be/5CaVhGTG8eA?t=463    
+
 One of the ideas driving this concept is that robots, from Amazon to AliExpress, can cost anywhere between $20 and $600.
 Professional robotics equipment for engineering jobs can cost anywhere from $1,000 to $20,000.
 
